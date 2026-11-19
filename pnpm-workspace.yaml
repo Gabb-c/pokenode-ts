@@ -4,13 +4,13 @@ allowBuilds:
   msw: true
   vue-demi: true
 minimumReleaseAgeExclude:
-  - '@vitest/coverage-v8@5.1.0'
-  - '@vitest/mocker@5.1.0'
-  - '@vitest/pretty-format@5.1.0'
-  - '@vitest/spy@5.1.0'
-  - '@vitest/ui@5.1.0'
-  - '@vitest/utils@5.1.0'
-  - vitest@5.1.0
+  - '@vitest/coverage-v8@5.1.0 || 5.1.1'
+  - '@vitest/mocker@5.1.0 || 5.1.1'
+  - '@vitest/pretty-format@5.1.0 || 5.1.1'
+  - '@vitest/spy@5.1.0 || 5.1.1'
+  - '@vitest/ui@5.1.0 || 5.1.1'
+  - '@vitest/utils@5.1.0 || 5.1.1'
+  - vitest@5.1.0 || 5.1.1
   - '@biomejs/biome@2.6.8'
   - '@biomejs/cli-android-arm64@2.6.8'
   - '@biomejs/cli-android-x64@2.6.8'
