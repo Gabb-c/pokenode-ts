@@ -1,5 +1,13 @@
 # Changelog
 
+## [5.0.3](https://github.com/Gabb-c/pokenode-ts/compare/v5.0.2...v5.0.3) (2026-12-05)
+
+
+### 🐛 Bug Fixes
+
+* **constants:** add reminder to MOVE_LEARN_METHODS ([#1445](https://github.com/Gabb-c/pokenode-ts/issues/1445)) ([d4eaba5](https://github.com/Gabb-c/pokenode-ts/commit/d4eaba5f7154212cf330ba2fe80e6402abb97f38))
+* **models:** add enhancement_level to PokemonMoveVersion ([#1447](https://github.com/Gabb-c/pokenode-ts/issues/1447)) ([4e72883](https://github.com/Gabb-c/pokenode-ts/commit/4e7288321c472f06699d4c3dc867e31a7189e0d2))
+
 ## [5.0.2](https://github.com/Gabb-c/pokenode-ts/compare/v5.0.1...v5.0.2) (2026-11-13)
 
 
