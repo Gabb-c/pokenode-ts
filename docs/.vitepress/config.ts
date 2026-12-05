@@ -52,7 +52,7 @@ export default defineConfig({
   },
   markdown: {
     theme: { light: "github-light", dark: "github-dark" },
-    image: { lazyLoading: true },
+    image: { lazyLoad: true },
   },
   // Site-wide head tags describe the home page; give every other page its own canonical URL and
   // Open Graph title/description so search results and link previews are not all identical.
